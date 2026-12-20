@@ -1,16 +1,16 @@
 # Best Tools to Trade Prediction Markets (2026): Verified Directory
 
-Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 58 APIs and SDKs are each in their own section. Everything was re-checked on 2026-09-08.
+Which tool fits depends on how many venues you trade. The terminals most traders start with are Kalshi Pro, Polymarket's app, Kairos, and Hyperliquid's interface; the first two cover one venue each, Kairos merges several. The rest of the first table covers the other terminals and aggregators. Bots, alert services, analytics and the 58 APIs and SDKs are each in their own section. Everything was re-checked on 2026-12-20.
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**288 tools. 232 live or in beta. 8 shut down or expired. Last full verification: 2026-09-08.**
+**289 tools. 233 live or in beta. 8 shut down or expired. Last full verification: 2026-09-08.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
 ## Contents
 
-- [Terminals & Aggregators](#terminals--aggregators) (30)
+- [Terminals & Aggregators](#terminals--aggregators) (31)
 - [Trading Bots & Chat Trading](#trading-bots--chat-trading) (25)
 - [Arbitrage](#arbitrage) (7)
 - [Copy Trading & Portfolio](#copy-trading--portfolio) (6)
@@ -54,6 +54,7 @@ A prediction market terminal is a trading interface that replaces a venue's basi
 | [Prediction Hunt](https://www.predictionhunt.com/) | Odds comparison across Polymarket, Kalshi, Predict.fun, PredictIt, ProphetX and Opinion with matched contracts, divergence flags, calculators and a free-tier API. Links out to trade. | Polymarket, Kalshi, Predict.fun, PredictIt, ProphetX, Opinion | No | Free; paid API tiers | Live · 2026-08-27 |
 | [Predictions Terminal](https://predictionsterminal.com) | Analytics terminal tracking 30,000+ markets across Polymarket, Kalshi and sportsbooks with arbitrage scanner, whale tracker, news scoring, paper trading and a strategy backtesting lab. | Polymarket, Kalshi, sportsbooks | No | Free + Pro $49/mo | Live · 2026-08-27 |
 | [Robinhood Prediction Markets Hub](https://robinhood.com/us/en/about/prediction-markets/) | Robinhood's in-app hub for event contracts sourced from Kalshi, covering economics and sports. Robinhood is also acquiring MIAXdx with Susquehanna to run its own CFTC exchange. | Kalshi | Yes | $0.02 per contract ($0.01 Robinhood, $0.01 Kalshi) | Unreachable · 2026-08-27 |
+| [SettleMath](https://settlemath.app) | Live charts, order books, a fair value model and custom alerts for Kalshi's 15 minute and hourly markets. Past windows are saved second by second. A desktop app can place your orders. | Kalshi | Yes | Free (90 s delayed) + $44.99/mo or $249/yr | Live · 2026-12-20 |
 | [Sharpe Terminal](https://beta.sharpeterminal.com/) | Public-beta terminal with OCO and conditional orders, portfolio P&L, liquidity scans and Polymarket comment feeds alongside price data for Polymarket and Kalshi. | Polymarket, Kalshi | Yes | Not published | Beta · 2026-08-27 |
 | [Stand](https://www.stand.trade/) | Trading terminal and Discord bot for following Polymarket whale wallets, getting fast alerts and copy trading their positions, with Kalshi shown alongside. | Polymarket, Kalshi | Yes | Not published | Live · 2026-08-27 |
 | [Synthesis](https://synthesis.trade/) | Dashboard that lines up live order books and prices across Polymarket, Kalshi and Limitless for cross-venue comparison. | Polymarket, Kalshi, Limitless | ? | Not published | Unverified · 2026-08-27 |
