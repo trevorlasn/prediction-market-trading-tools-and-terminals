@@ -5352,6 +5352,28 @@
   ]
  },
  {
+  "name": "SettleMath",
+  "url": "https://settlemath.app",
+  "category": "Terminals & Aggregators",
+  "description": "Live charts, order books, a fair value model and custom alerts for Kalshi's 15 minute and hourly markets. Past windows are saved second by second. A desktop app can place your orders.",
+  "venues": [
+   "Kalshi"
+  ],
+  "executes_trades": true,
+  "pricing": "Free (90 s delayed) + $44.99/mo or $249/yr",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Site loads, changelog entry dated 2026-12-18.",
+  "last_verified": "2026-12-20",
+  "sources": [
+   "https://settlemath.app",
+   "https://settlemath.app/pricing",
+   "https://settlemath.app/whats-new"
+  ]
+ },
+ {
   "name": "SocialPredict",
   "url": "https://github.com/openpredictionmarkets/socialpredict",
   "category": "Infrastructure & DeFi",
